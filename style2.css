@@ -1,0 +1,92 @@
+/* ===== BODY BACKGROUND ===== */
+body {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ===== TITLE BLOCK ===== */
+.page-title {
+    background-color: rgba(220, 255, 220, 0.60);
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* ===== MAIN CATALOG WRAPPER ===== */
+.catalog-container {
+    background-color: rgba(220, 255, 220, 0.60);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* ВАЖНО: чтобы фон реально обволакивал обе колонки */
+.catalog-container .row {
+    align-items: flex-start;
+}
+
+/* ===== LEFT MENU ===== */
+.list-group {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.list-group-item {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: none;
+    transition: 0.2s;
+}
+
+.list-group-item:hover {
+    background-color: #c8f7c5;
+}
+
+/* sticky меню */
+.sticky-top {
+    top: 20px;
+}
+
+/* ===== RIGHT SIDE SECTIONS ===== */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    background-color: rgba(255, 255, 255, 0.92);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* ===== TEXT ===== */
+h1, h2, h5, p {
+    color: #1f2d1f;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 30px;
+}
+
+/* ===== SMOOTH SCROLL ===== */
+html {
+    scroll-behavior: smooth;
+}
